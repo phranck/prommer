@@ -1,9 +1,9 @@
 <div align="center">
 
-[![license](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgit.layered.work%2Fapi%2Fv1%2Frepos%2Fphranck%2Fprommer&query=%24.licenses%5B0%5D&style=flat&color=e53935&label=license)](https://layered.mit-license.org)
-[![last commit](https://img.shields.io/gitea/last-commit/phranck/prommer/develop?gitea_url=https%3A%2F%2Fgit.layered.work&style=flat&color=fb8c00&label=last%20commit)](https://git.layered.work/phranck/prommer/commits/branch/develop)
-[![languages](https://img.shields.io/gitea/languages/count/phranck/prommer?gitea_url=https%3A%2F%2Fgit.layered.work&style=flat&color=f9a825&label=languages)](https://git.layered.work/phranck/prommer)
-[![stars](https://img.shields.io/gitea/stars/phranck/prommer?gitea_url=https%3A%2F%2Fgit.layered.work&style=flat&color=43a047&label=stars)](https://git.layered.work/phranck/prommer)
+[![license](https://img.shields.io/badge/license-MIT-e53935?style=flat&label=license)](https://layered.mit-license.org)
+[![last commit](https://img.shields.io/github/last-commit/phranck/prommer/develop?style=flat&color=fb8c00&label=last%20commit)](https://github.com/phranck/prommer/commits/develop)
+[![languages](https://img.shields.io/github/languages/count/phranck/prommer?style=flat&color=f9a825&label=languages)](https://github.com/phranck/prommer)
+[![stars](https://img.shields.io/github/stars/phranck/prommer?style=flat&color=43a047&label=stars)](https://github.com/phranck/prommer)
 
 <img src="Artwork/banner.png" alt="The Prommer window, with the product name, manufacturer, product ID and serial number of a NeXT Sound Box mini" width="860">
 
